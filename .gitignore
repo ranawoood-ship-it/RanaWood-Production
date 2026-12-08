@@ -1,0 +1,19 @@
+# Dependencies & Build
+/node_modules
+/.next/
+/out/
+/build
+
+# Local Environment & Secrets
+.env
+.env*.local
+
+# Local Runtime Database & Email Outbox
+/data/ranawood.db*
+/data/outbox/
+
+# Logs & OS
+npm-debug.log*
+yarn-debug.log*
+.DS_Store
+Thumbs.db
